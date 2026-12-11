@@ -10,7 +10,6 @@ except ImportError:
     extra = {'scripts': ["bin/pyflakes"]}
 else:
     extra = {
-        'test_suite': 'pyflakes.test',
         'entry_points': {
             'console_scripts': ['pyflakes = pyflakes.api:main'],
         },
@@ -47,7 +46,6 @@ setup(
         "Development Status :: 6 - Mature",
         "Environment :: Console",
         "Intended Audience :: Developers",
-        "License :: OSI Approved :: MIT License",
         "Programming Language :: Python",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3 :: Only",
